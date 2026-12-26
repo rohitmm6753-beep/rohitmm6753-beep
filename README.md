@@ -59,5 +59,6 @@ Publishing Paper 3
 🤝 Connect With Me
 GitHub: @rohitmm6753
 ORCID: [0009-0002-2363-1254](https://orcid.org/0009-0002-2363-1254)
+LinkedIn: [Rohit Mahale](https://linkedin.com/in/rohit-mahale-275a50458)
 
 <p align="center"> <b>Observing • Analyzing • Publishing</b> <br/> Thanks for visiting my profile! 🔭 </p>   
