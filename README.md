@@ -4,24 +4,31 @@ BSc Physics | White Dwarf Photometry | Gaia DR4 Period Search
 <p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Searching+for+periodicity+in+white+dwarfs;Analyzing+Gaia+DR4+epoch+photometry;Building+astrophysics+data+pipelines" alt="Typing SVG" /> </p>
 
 🧑‍🔬 About Me
-I'm Rohit Mahale, a BSc Physics (2nd Year) student at Moolji Jaitha College, Jalgaon. I work on white dwarf photometry using Gaia DR4 epoch data, performing Lomb–Scargle period searches and building reproducible analysis pipelines.
+I'm Rohit Mahale, a BSc Physics (2nd Year) student at Moolji Jaitha College, Jalgaon. I work on white dwarf photometry using Gaia DR4 epoch data, performing Lomb–Scargle period searches across 94→264 WD candidates and building reproducible analysis pipelines.
 
 🔭 Searching for periodicity in white dwarf candidates
 📡 Analyzing Gaia DR4 epoch photometry (G, BP, RP)
 🛠️ Building reproducible astrophysics data pipelines
-📊 Publishing open datasets on Zenodo
+📊 Publishing open datasets on Zenodo (3 DOIs)
 📚 Learning by running real data end-to-end
 
 🚀 Featured Projects
-1. Gaia DR4 WD Period Search
-Lomb–Scargle period search in 94 WD candidates from Gaia DR4 epoch G-band photometry. Null result with 62 mmag median 3σ upper limit.
+1. Gaia DR4 WD Period Search — 5° Field
+Lomb–Scargle period search in 264 WD candidates (PM > 100 mas/yr) from Gaia DR4 epoch photometry. Null result with 12.1 mmag median 3σ upper limit. 23/264 show BP−RP excess.
 
 Technologies: Python, Astropy, Pandas, NumPy, PyVO
 
 View Repository
 
-2. WD Candidate Catalog
-Color-selected catalog of 94 WD candidates with ADS novelty check (0/94 previously published) and BP−RP excess flags.
+2. Gaia DR4 WD Period Search — 0.5° Field
+Lomb–Scargle period search in 94 WD candidates. Null result with 62 mmag median 3σ upper limit. ADS novelty check: 0/94 previously published.
+
+Technologies: Python, Astropy, PyVO, ADS API
+
+View Repository
+
+3. WD Candidate Catalog
+Color-selected catalog of 94 WD candidates with BP−RP excess flags and ADS cross-match.
 
 Technologies: Python, Gaia TAP, ADS API
 
@@ -33,10 +40,11 @@ View Repository
 Astrophysics & Data
 
 Lomb–Scargle period analysis
-Gaia DR4 TAP queries
+Gaia DR4 TAP queries (ADQL)
 Baluev (2008) FAP estimation
 Phase-folding & light curve analysis
 ADS coordinate cross-matching
+Proper motion selection
 
 Tools & Platforms
 
@@ -50,11 +58,10 @@ GitHub, Zenodo
 <p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=rohitmm6753&show_icons=true&theme=tokyonight&hide_border=true" height="165" /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohitmm6753&layout=compact&theme=tokyonight&hide_border=true" height="165" /> </p>
 
 🎯 Current Focus
-Extending period search to 5° field (200+ WDs)
-Adding BP/RP three-band analysis
+Writing Paper 3 (264 WDs, 12.1 mmag)
+Planning new project (TESS / pulsations)
 Cross-matching with NED/2MASS catalogs
-TESS follow-up on BP−RP excess sources
-Publishing Paper 3
+Spectroscopic follow-up design
 
 🤝 Connect With Me
 GitHub: @rohitmm6753
