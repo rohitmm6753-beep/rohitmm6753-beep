@@ -18,21 +18,21 @@ Lomb–Scargle period search in 264 WD candidates (PM > 100 mas/yr) from Gaia DR
 
 Technologies: Python, Astropy, Pandas, NumPy, PyVO
 
-View Repository
+[View Repository](https://github.com/rohitmm6753/gaia_dr4_wd_period)
 
 2. Gaia DR4 WD Period Search — 0.5° Field
 Lomb–Scargle period search in 94 WD candidates. Null result with 62 mmag median 3σ upper limit. ADS novelty check: 0/94 previously published.
 
 Technologies: Python, Astropy, PyVO, ADS API
 
-View Repository
+[View Repository](https://github.com/rohitmm6753/gaia_dr4_wd_period)
 
 3. WD Candidate Catalog
 Color-selected catalog of 94 WD candidates with BP−RP excess flags and ADS cross-match.
 
 Technologies: Python, Gaia TAP, ADS API
 
-View Repository
+[View Repository](https://github.com/rohitmm6753/gaia_dr4_wd_period)
 
 🛠️ Technical Skills
 <p align="left"> <img src="https://skillicons.dev/icons?i=python,astropy,pandas,numpy,jupyter,git,github,latex" /> </p>
@@ -58,10 +58,9 @@ GitHub, Zenodo
 <p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=rohitmm6753&show_icons=true&theme=tokyonight&hide_border=true" height="165" /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohitmm6753&layout=compact&theme=tokyonight&hide_border=true" height="165" /> </p>
 
 🎯 Current Focus
-Writing Paper 3 (264 WDs, 12.1 mmag)
-Planning new project (TESS / pulsations)
-Cross-matching with NED/2MASS catalogs
-Spectroscopic follow-up design
+Waiting for arXiv endorsement (Paper 1)
+Preparing journal submission (MNRAS/A&A)
+Planning next project (new topic)
 
 🤝 Connect With Me
 GitHub: @rohitmm6753
